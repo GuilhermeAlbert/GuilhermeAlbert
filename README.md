@@ -1,16 +1,12 @@
-# Guilherme Albert
+### Hey, I'm Guilherme! 👋
 
-Senior Software Engineer · AI Engineer · Tech Lead
+💻 Senior Software Engineer · Applied AI
 
-I build **AI-first web and mobile products** used by real users.
-12+ years shipping full stack.
+### Currently
 
-Brazil · Remote · EN / PT · Open to work
+📚 Studying Bitcoin and AI.
 
-[LinkedIn](https://www.linkedin.com/in/guilhermealbert)
+### Find me elsewhere 🌎
 
-## What I do
-
-- **Product Engineering**: End-to-end delivery across backend, frontend and mobile. Performance, observability, scale.
-- **AI Engineering**: LLM workflows, vector stores, RAG pipelines and production AI features that don't break in the real world.
-- **Technical Leadership**: Clarity. Alignment. Velocity. I lead teams by reducing friction and raising the bar through code reviews and process.
+🌐 [Website](https://guilhermealbert.com)  
+💼 [LinkedIn](https://www.linkedin.com/in/guilhermealbert)
