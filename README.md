@@ -2,10 +2,6 @@
 
 💻 Senior Software Engineer · Applied AI
 
-### Currently
-
-📚 Studying Bitcoin and AI.
-
 ### Find me elsewhere 🌎
 
 🌐 [Website](https://guilhermealbert.com)  
